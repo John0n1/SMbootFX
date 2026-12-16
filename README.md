@@ -99,6 +99,7 @@ ________________________________________________________________
 - KernelSU Next 3.0+ requires a metamodule (e.g. `meta-overlayfs`) for modules to mount; install it in KernelSU Manager, then reinstall this module.
 - For installation issues, check Magisk logs or try reinstalling the module.
 - If problems persist, disable the module in Magisk and reboot to restore the original animation.
+- Please report any issues via the issues tab here on github. 
 
 ## Supported Devices
 
@@ -106,8 +107,8 @@ Most Samsung Galaxy devices manufactured after 2012 are supported.
 
 Confirmed working on:
 
-* **Galaxy S series:** S21, S22, S23, S24, S25
-* **Galaxy A series:** A52, A53, A54, A55, A56
+* **Galaxy S, Ultra and S+ series:** S21, S22, S23, S24, S25, S26
+* **Galaxy A series:** A52, A53, A54, A55, A56, A70
 * **Galaxy Fold/Flip series**
 
 To confirm support for your specific device, check if the following files exist in either `/system/media/` or `/vendor/media/`:
